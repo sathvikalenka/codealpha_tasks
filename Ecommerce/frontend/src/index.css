@@ -1,0 +1,312 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#F8F5F1;
+  color:#3D342D;
+  min-height:100vh;
+}
+
+/* Header */
+
+h1{
+  text-align:center;
+  padding:30px 0;
+  font-size:3rem;
+  color:#6B5B4D;
+  letter-spacing:2px;
+}
+
+/* Navbar */
+
+nav{
+  background:#4A5568;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:30px;
+  padding:18px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+nav a{
+  color:#F8F5F1;
+  text-decoration:none;
+  font-size:16px;
+  font-weight:600;
+  padding:10px 18px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  background:#6B5B4D;
+  color:white;
+}
+
+/* Hero Section */
+
+.hero{
+  text-align:center;
+  padding:100px 20px;
+}
+
+.hero h2{
+  font-size:2.8rem;
+  color:#6B5B4D;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:700px;
+  margin:auto;
+  color:#7B6F61;
+  line-height:1.8;
+  font-size:1.1rem;
+  margin-bottom:35px;
+}
+
+/* Shop Now Button */
+
+.shop-btn{
+  display:inline-block;
+  background:#6B5B4D;
+  color:white;
+  text-decoration:none;
+  padding:15px 40px;
+  border-radius:10px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.shop-btn:hover{
+  background:#8B7D6B;
+  transform:translateY(-3px);
+}
+
+/* Container */
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  padding:30px 0;
+}
+
+/* Search & Inputs */
+
+input{
+  width:100%;
+  max-width:500px;
+  display:block;
+  margin:20px auto;
+  padding:14px;
+  border:1px solid #D8D1C8;
+  border-radius:10px;
+  background:white;
+  font-size:16px;
+  outline:none;
+}
+
+input:focus{
+  border-color:#8B7D6B;
+}
+
+/* Products Grid */
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+/* Cards */
+
+.card{
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 6px 15px rgba(0,0,0,0.08);
+  transition:0.3s;
+  text-align:center;
+  padding:20px;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.card h2{
+  margin-top:15px;
+  color:#6B5B4D;
+}
+
+.card h3{
+  color:#8B7D6B;
+  margin:10px 0;
+}
+
+/* Buttons */
+
+button{
+  border:none;
+  background:#6B5B4D;
+  color:white;
+  padding:12px 20px;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:600;
+  margin:5px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#8B7D6B;
+}
+
+.logout-btn{
+  background:#4A5568;
+}
+
+.logout-btn:hover{
+  background:#374151;
+}
+
+/* Login / Register */
+
+.auth-box{
+  max-width:500px;
+  margin:50px auto;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.auth-box h1{
+  padding-top:0;
+}
+
+/* Product Details */
+
+.product-details{
+  background:white;
+  max-width:900px;
+  margin:40px auto;
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.product-details img{
+  width:350px;
+  max-width:100%;
+  border-radius:15px;
+  margin-bottom:20px;
+}
+
+.product-details h2{
+  color:#6B5B4D;
+  margin-bottom:10px;
+}
+
+.product-details p{
+  color:#7B6F61;
+  line-height:1.8;
+}
+
+/* Cart */
+
+.cart-container{
+  width:90%;
+  margin:auto;
+}
+
+.cart-container .card{
+  margin-bottom:20px;
+}
+
+/* Checkout */
+
+.checkout-container{
+  width:90%;
+  margin:auto;
+}
+
+/* Total */
+
+.total-box{
+  text-align:center;
+  margin-top:25px;
+}
+
+.total-box h2{
+  color:#6B5B4D;
+}
+
+/* Empty Cart */
+
+.empty{
+  text-align:center;
+  margin-top:50px;
+  font-size:24px;
+  color:#7B6F61;
+}
+
+/* Footer */
+
+footer{
+  margin-top:60px;
+  text-align:center;
+  padding:25px;
+  background:#4A5568;
+  color:white;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  h1{
+    font-size:2rem;
+  }
+
+  nav{
+    flex-wrap:wrap;
+    gap:15px;
+  }
+
+  .hero{
+    padding:60px 20px;
+  }
+
+  .hero h2{
+    font-size:2rem;
+  }
+
+  .card img{
+    height:220px;
+  }
+
+  button{
+    width:90%;
+  }
+
+  .product-details{
+    width:95%;
+  }
+}

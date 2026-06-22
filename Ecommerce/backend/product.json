@@ -1,0 +1,358 @@
+[
+  {
+    "name":"iPhone 15",
+    "image":"https://picsum.photos/300?1",
+    "price":79999,
+    "category":"Electronics",
+    "description":"Apple smartphone with advanced camera system."
+  },
+  {
+    "name":"Samsung Galaxy S25",
+    "image":"https://picsum.photos/300?2",
+    "price":74999,
+    "category":"Electronics",
+    "description":"Flagship Android smartphone."
+  },
+  {
+    "name":"MacBook Air M4",
+    "image":"https://picsum.photos/300?3",
+    "price":114999,
+    "category":"Electronics",
+    "description":"Lightweight laptop with powerful performance."
+  },
+  {
+    "name":"Dell Inspiron 15",
+    "image":"https://picsum.photos/300?4",
+    "price":59999,
+    "category":"Electronics",
+    "description":"Reliable laptop for work and study."
+  },
+  {
+    "name":"Sony WH-1000XM5",
+    "image":"https://picsum.photos/300?5",
+    "price":24999,
+    "category":"Electronics",
+    "description":"Premium noise-cancelling headphones."
+  },
+  {
+    "name":"Boat Rockerz 550",
+    "image":"https://picsum.photos/300?6",
+    "price":1999,
+    "category":"Electronics",
+    "description":"Wireless Bluetooth headphones."
+  },
+  {
+    "name":"Apple Watch Series 10",
+    "image":"https://picsum.photos/300?7",
+    "price":42999,
+    "category":"Electronics",
+    "description":"Smartwatch with health tracking."
+  },
+  {
+    "name":"Mi Smart Band 9",
+    "image":"https://picsum.photos/300?8",
+    "price":3499,
+    "category":"Electronics",
+    "description":"Fitness tracking smart band."
+  },
+  {
+    "name":"Canon EOS R50",
+    "image":"https://picsum.photos/300?9",
+    "price":68999,
+    "category":"Electronics",
+    "description":"Mirrorless camera for creators."
+  },
+  {
+    "name":"JBL Flip 6",
+    "image":"https://picsum.photos/300?10",
+    "price":8999,
+    "category":"Electronics",
+    "description":"Portable Bluetooth speaker."
+  },
+
+  {
+    "name":"Men's Casual Shirt",
+    "image":"https://picsum.photos/300?11",
+    "price":999,
+    "category":"Fashion",
+    "description":"Comfortable cotton shirt."
+  },
+  {
+    "name":"Women's Floral Dress",
+    "image":"https://picsum.photos/300?12",
+    "price":1499,
+    "category":"Fashion",
+    "description":"Elegant floral printed dress."
+  },
+  {
+    "name":"Slim Fit Jeans",
+    "image":"https://picsum.photos/300?13",
+    "price":1299,
+    "category":"Fashion",
+    "description":"Stylish slim fit denim."
+  },
+  {
+    "name":"Leather Jacket",
+    "image":"https://picsum.photos/300?14",
+    "price":3999,
+    "category":"Fashion",
+    "description":"Premium leather jacket."
+  },
+  {
+    "name":"Running Shoes",
+    "image":"https://picsum.photos/300?15",
+    "price":2499,
+    "category":"Fashion",
+    "description":"Lightweight sports shoes."
+  },
+  {
+    "name":"Women's Handbag",
+    "image":"https://picsum.photos/300?16",
+    "price":1799,
+    "category":"Fashion",
+    "description":"Stylish handbag for daily use."
+  },
+  {
+    "name":"Sports Cap",
+    "image":"https://picsum.photos/300?17",
+    "price":499,
+    "category":"Fashion",
+    "description":"Comfortable adjustable cap."
+  },
+  {
+    "name":"Sunglasses",
+    "image":"https://picsum.photos/300?18",
+    "price":899,
+    "category":"Fashion",
+    "description":"UV-protected sunglasses."
+  },
+  {
+    "name":"Leather Wallet",
+    "image":"https://picsum.photos/300?19",
+    "price":699,
+    "category":"Fashion",
+    "description":"Premium leather wallet."
+  },
+  {
+    "name":"Formal Blazer",
+    "image":"https://picsum.photos/300?20",
+    "price":2999,
+    "category":"Fashion",
+    "description":"Professional formal blazer."
+  },
+
+  {
+    "name":"Office Chair",
+    "image":"https://picsum.photos/300?21",
+    "price":6999,
+    "category":"Furniture",
+    "description":"Ergonomic office chair."
+  },
+  {
+    "name":"Study Table",
+    "image":"https://picsum.photos/300?22",
+    "price":5499,
+    "category":"Furniture",
+    "description":"Wooden study desk."
+  },
+  {
+    "name":"Sofa Set",
+    "image":"https://picsum.photos/300?23",
+    "price":25999,
+    "category":"Furniture",
+    "description":"Luxury 3-seater sofa."
+  },
+  {
+    "name":"Bookshelf",
+    "image":"https://picsum.photos/300?24",
+    "price":3499,
+    "category":"Furniture",
+    "description":"Modern wooden bookshelf."
+  },
+  {
+    "name":"Dining Table",
+    "image":"https://picsum.photos/300?25",
+    "price":14999,
+    "category":"Furniture",
+    "description":"6-seater dining table."
+  },
+
+  {
+    "name":"Coffee Maker",
+    "image":"https://picsum.photos/300?26",
+    "price":3999,
+    "category":"Home",
+    "description":"Automatic coffee machine."
+  },
+  {
+    "name":"Air Fryer",
+    "image":"https://picsum.photos/300?27",
+    "price":5999,
+    "category":"Home",
+    "description":"Healthy oil-free cooking."
+  },
+  {
+    "name":"Vacuum Cleaner",
+    "image":"https://picsum.photos/300?28",
+    "price":7999,
+    "category":"Home",
+    "description":"Powerful home cleaning device."
+  },
+  {
+    "name":"Mixer Grinder",
+    "image":"https://picsum.photos/300?29",
+    "price":3499,
+    "category":"Home",
+    "description":"Kitchen mixer with 3 jars."
+  },
+  {
+    "name":"Water Purifier",
+    "image":"https://picsum.photos/300?30",
+    "price":10999,
+    "category":"Home",
+    "description":"RO water purification system."
+  },
+
+  {
+    "name":"Atomic Habits",
+    "image":"https://picsum.photos/300?31",
+    "price":499,
+    "category":"Books",
+    "description":"Best-selling self improvement book."
+  },
+  {
+    "name":"Rich Dad Poor Dad",
+    "image":"https://picsum.photos/300?32",
+    "price":399,
+    "category":"Books",
+    "description":"Personal finance classic."
+  },
+  {
+    "name":"The Psychology of Money",
+    "image":"https://picsum.photos/300?33",
+    "price":449,
+    "category":"Books",
+    "description":"Lessons about wealth and behavior."
+  },
+  {
+    "name":"Deep Work",
+    "image":"https://picsum.photos/300?34",
+    "price":499,
+    "category":"Books",
+    "description":"Master focused success."
+  },
+  {
+    "name":"Think and Grow Rich",
+    "image":"https://picsum.photos/300?35",
+    "price":299,
+    "category":"Books",
+    "description":"Classic success philosophy."
+  },
+
+  {
+    "name":"Laptop Backpack",
+    "image":"https://picsum.photos/300?36",
+    "price":1499,
+    "category":"Accessories",
+    "description":"Water-resistant backpack."
+  },
+  {
+    "name":"Wireless Mouse",
+    "image":"https://picsum.photos/300?37",
+    "price":799,
+    "category":"Accessories",
+    "description":"Ergonomic wireless mouse."
+  },
+  {
+    "name":"Mechanical Keyboard",
+    "image":"https://picsum.photos/300?38",
+    "price":2999,
+    "category":"Accessories",
+    "description":"RGB mechanical keyboard."
+  },
+  {
+    "name":"Power Bank",
+    "image":"https://picsum.photos/300?39",
+    "price":1499,
+    "category":"Accessories",
+    "description":"20000mAh fast charging power bank."
+  },
+  {
+    "name":"USB Hub",
+    "image":"https://picsum.photos/300?40",
+    "price":999,
+    "category":"Accessories",
+    "description":"Multi-port USB hub."
+  },
+
+  {
+    "name":"Gaming Chair",
+    "image":"https://picsum.photos/300?41",
+    "price":10999,
+    "category":"Furniture",
+    "description":"Comfortable gaming chair."
+  },
+  {
+    "name":"Smart TV 55 Inch",
+    "image":"https://picsum.photos/300?42",
+    "price":45999,
+    "category":"Electronics",
+    "description":"4K Ultra HD Smart TV."
+  },
+  {
+    "name":"Bluetooth Earbuds",
+    "image":"https://picsum.photos/300?43",
+    "price":2499,
+    "category":"Electronics",
+    "description":"True wireless earbuds."
+  },
+  {
+    "name":"Yoga Mat",
+    "image":"https://picsum.photos/300?44",
+    "price":899,
+    "category":"Sports",
+    "description":"Anti-slip yoga mat."
+  },
+  {
+    "name":"Cricket Bat",
+    "image":"https://picsum.photos/300?45",
+    "price":2499,
+    "category":"Sports",
+    "description":"Professional cricket bat."
+  },
+  {
+    "name":"Football",
+    "image":"https://picsum.photos/300?46",
+    "price":799,
+    "category":"Sports",
+    "description":"Match quality football."
+  },
+  {
+    "name":"Tennis Racket",
+    "image":"https://picsum.photos/300?47",
+    "price":2999,
+    "category":"Sports",
+    "description":"Lightweight tennis racket."
+  },
+  {
+    "name":"Gym Dumbbells",
+    "image":"https://picsum.photos/300?48",
+    "price":1999,
+    "category":"Sports",
+    "description":"Adjustable dumbbell set."
+  },
+  {
+    "name":"Protein Shaker",
+    "image":"https://picsum.photos/300?49",
+    "price":399,
+    "category":"Sports",
+    "description":"Leak-proof protein shaker."
+  },
+  {
+    "name":"Cycling Helmet",
+    "image":"https://picsum.photos/300?50",
+    "price":1499,
+    "category":"Sports",
+    "description":"Safety helmet for cycling."
+  }
+]
